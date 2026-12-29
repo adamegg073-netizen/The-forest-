@@ -1,0 +1,19 @@
+
+{
+  "name": "wild-valley-survival",
+  "version": "1.0.0",
+  "private": true,
+  "description": "لعبة وادي البرية - عالم مفتوح وبقاء",
+  "author": "Wild Valley Studio",
+  "scripts": {
+    "sync": "cap sync",
+    "android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/android": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
